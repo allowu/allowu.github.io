@@ -1,15 +1,10 @@
-
 /* 首页背景图片 */
 header.intro-header.custom-home-header {
-    height: 600px;
-    min-height: 600px;
+    height: 380px;
+    min-height: 380px;
 
-    /* 图片完整铺满背景区域 */
     background-size: cover;
-
-    /* 图片取景位置 */
     background-position: center 45%;
-
     background-repeat: no-repeat;
 }
 
@@ -32,7 +27,7 @@ header.intro-header.custom-home-header .site-heading {
 
 /* 主标题 */
 header.intro-header.custom-home-header .site-heading h1 {
-    font-size: 64px;
+    font-size: 48px;
     font-weight: 700;
     color: #ffffff;
     text-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
@@ -41,22 +36,22 @@ header.intro-header.custom-home-header .site-heading h1 {
 /* 副标题 */
 header.intro-header.custom-home-header .site-heading .subheading {
     color: rgba(255, 255, 255, 0.95);
-    font-size: 20px;
+    font-size: 17px;
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
 /* 手机端适配 */
 @media (max-width: 767px) {
     header.intro-header.custom-home-header {
-        height: 480px;
-        min-height: 480px;
+        height: 280px;
+        min-height: 280px;
     }
 
     header.intro-header.custom-home-header .site-heading h1 {
-        font-size: 38px;
+        font-size: 32px;
     }
 
     header.intro-header.custom-home-header .site-heading .subheading {
-        font-size: 16px;
+        font-size: 14px;
     }
 }
