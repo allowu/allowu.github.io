@@ -1,12 +1,12 @@
 ---
-layout : post
-title :  "allowuの学习日记(2026.11.28)
-author : "allowu"
-header-style : text
-catalog : true
+layout: post
+title:  "allowuの学习日记(2026.11.28)
+author: "allowu"
+header-style: text
+catalog: true
 tags:
-     -日记
-     -算法
+    - 日记
+    - 算法
 ---
 ### 碎碎念:
 今天去参加了蓝桥杯的预选赛,有所收获,还是挺好.
