@@ -1,0 +1,12 @@
+/* 首页背景自定义 */
+header.intro-header.custom-home-header {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: scroll;
+}
+
+/* 首页遮罩 */
+header.intro-header.custom-home-header .header-mask {
+    background: rgba(0, 0, 0, 0.35);
+}
