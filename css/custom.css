@@ -1,11 +1,11 @@
 /* 首页背景自定义 */
 header.intro-header.custom-home-header {
+    height: 550px;
+    min-height: 550px;
     background-size: cover;
+    background-position: center 45%;
     background-repeat: no-repeat;
-    background-position: center center;
-    background-attachment: scroll;
 }
-
 /* 首页遮罩 */
 header.intro-header.custom-home-header .header-mask {
     background: rgba(0, 0, 0, 0.35);
