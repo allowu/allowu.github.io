@@ -1,28 +1,20 @@
 
-/* =================================
-   首页 Header 背景
-================================= */
-
+/* 首页背景图片 */
 header.intro-header.custom-home-header {
     height: 600px;
     min-height: 600px;
-    padding: 0;
 
-    /* 背景图片 */
+    /* 图片完整铺满背景区域 */
     background-size: cover;
-    background-position: center 45%;
-    background-repeat: no-repeat;
 
-    /* 标题垂直居中 */
-    display: flex;
-    align-items: center;
-    position: relative;
+    /* 图片取景位置 */
+    background-position: center 45%;
+
+    background-repeat: no-repeat;
 }
 
 /* 背景遮罩 */
 header.intro-header.custom-home-header .header-mask {
-    position: absolute;
-    inset: 0;
     background: rgba(0, 0, 0, 0.18);
 }
 
