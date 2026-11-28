@@ -1,0 +1,64 @@
+---
+layout : post
+title :  "allowuの学习日记(2026.11.28)
+author : "allowu"
+header-style : text
+catalog : true
+tags:
+     -日记
+     -算法
+---
+### 碎碎念:
+今天去参加了蓝桥杯的预选赛,有所收获,还是挺好.
+一个是当你没有很明显的思路时可以先看看下一道题.比方说第四题我后来才看出来要用广度优先算法,死磕了很久,后面看第五题时一眼就看出要的是我很熟悉的前缀和,但此时时间已不足五分钟,就这样与20分擦肩而过.
+第二是注意观察测试用例.第四题我耗时非常久也没有做出来,就是因为没有好好观察测试用例,对题目的条件有一个先入为主的判断并深信不疑.所以无论何时测试用例都非常重要!它不仅可以展现题目中未给出的信息,还可以让我们通过测试用例判断关键规律,明确输出形式等等.
+
+### 有趣的题目:
+
+- 给出五个数a,b,x,y,n其中a大于等于x,b大于等于y,我们对a与b进行减法运算,总共最多减n,怎样使ab最小.
+
+---
+设i为对a减一的操作数,j为对b减一的操作数,则设有常数k满足:
+$$
+k=i+j=min(n,a-x+b-y)
+$$
+又:
+$$
+f(i,j)=(a-i)(b-j)
+$$
+代入j=k-i,则有:
+$$
+f(i)=-i^2+(a-b+k)i+a(b-k)
+$$
+可以看到这是一个关于i的二次函数,开口向下,故当i最小/最大时有f(i)最大,故可写出下列代码:
+```python
+a,b,x,y,n=map(int,stdin.readline().split())
+k=min(n,a+b-x-y)
+a1=max(x,a-n);b1=max(y,b-(n-(a-a1)))
+b1=max(y,b-n);a2=max(x,a-(n-(b-b2)))
+print(min(a1*b1,a2*b2))
+```
+我在预选赛上并没有想到这种思路,只是根据高中基本不等式的知识猜想到应该将a与b之间的绝对差值增大,结果一次AC.所以---------**一定要学好数学啊!!**
+
+---
+嗯,我还发现我对广度优先算法不够熟悉,嗯,等我吃个饭先.
+
+---
+吃完啦~吃的土豆丝和豆腐炒肉,味道还行.
+实现一下代码:
+```python
+from collections import deque
+def bfs(graph,start):
+    visited=set([start])
+    queue=deque([start])
+    order=[]
+    while queue:
+        node=queue.popleft()
+        order.add(node)
+        for x in graph[node]:
+            if x not in visited:
+                queue.append(x)
+                visited.add(x)
+    return order
+```
+差不多就这样吧.拜拜~
